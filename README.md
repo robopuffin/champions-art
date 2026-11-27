@@ -11,6 +11,18 @@ Addresses always name a tag, never a branch, so a released sheet's art can't cha
 - `art-10`: adds Ogre and Pulsar, the colour kit's two drawings as painted, cut head to sole at 320 px. From here a look is a finished picture, coloured before it is published; a character may have a few variants, each its own file.
 - `art-12`: newer paintings of Foxbat, Doctor Destroyer and Esper; first drawings of Black Harlequin and Gauntlet; twenty-eight villains from the books; six variants (`foxbat-aims`, `dr-destroyer-comic`, `black-mamba-scaled`…); six silhouettes for someone unseen or unknown; and `tokens/`, a round token of each figure's face for the map, 280 px.
 - `art-13`: `plasmoid` is now the twin-core painting (the 4e look), the earlier one kept as `plasmoid-prismatic`; Armadillo (his 4e look); `bound-sun` and `prominence`, the two sun paintings, a designed character's two forms (its name the user's to confirm); Howler's colour masks removed (nothing recolours since `art-10`).
+- `art-14`: Holocaust and Rakshasa; every token remade to the token standard below, and two from the user's own tokens (Blowtorch, Scorpia) for characters with no painting yet.
+
+## Tokens
+
+The user's standard (2026-11-27, the Side ring), for every map token here:
+
+- **Size and shape:** 280 px square, WebP, a full disc, transparent outside it. No text: Roll20 draws the name.
+- **Crop:** head and shoulders, the square 2.4 head-heights wide, the face a little above the middle.
+- **Backdrop:** a glow of the character's main colour, dark at the edge.
+- **Ring:** 11 px, lit along its middle, in the character's side: blue for heroes, red for villains, grey for bystanders, agents and secret identities (so no ring gives one away), dark grey for someone unknown. A 2 px steel line inside it.
+- **Source:** the character's figure here; with no figure, the user's own token, cut to the disc and framed the same.
+- **Name:** `tokens/<figure id>.webp`, in the same tag as its figure. A character who changes sides gets a second token named for the side (`foxbat-hero.webp`).
 
 ## Names
 
