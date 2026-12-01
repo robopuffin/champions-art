@@ -13,6 +13,7 @@ Addresses always name a tag, never a branch, so a released sheet's art can't cha
 - `art-13`: `plasmoid` is now the twin-core painting (the 4e look), the earlier one kept as `plasmoid-prismatic`; Armadillo (his 4e look); `bound-sun` and `prominence`, the two sun paintings, a designed character's two forms (its name the user's to confirm); Howler's colour masks removed (nothing recolours since `art-10`).
 - `art-14`: Holocaust and Rakshasa; every token remade to the token standard below, and two from the user's own tokens (Blowtorch, Scorpia) for characters with no painting yet.
 - `art-15`: Plasmoid re-cut to its opaque body (its plasma's faint edges had left its first and last rows empty, so it measured short of head to sole).
+- `art-16`: every location repainted over a layout of its own, each with up to ten things in it that figures stand behind, and a new one, `zug-island`: 1448 × 1086 progressive JPEGs (4:3) at the sheet's indoor or outdoor camera.
 
 ## Tokens
 
