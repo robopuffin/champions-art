@@ -14,6 +14,7 @@ Addresses always name a tag, never a branch, so a released sheet's art can't cha
 - `art-14`: Holocaust and Rakshasa; every token remade to the token standard below, and two from the user's own tokens (Blowtorch, Scorpia) for characters with no painting yet.
 - `art-15`: Plasmoid re-cut to its opaque body (its plasma's faint edges had left its first and last rows empty, so it measured short of head to sole).
 - `art-16`: every location repainted over a layout of its own, each with up to ten things in it that figures stand behind, and a new one, `zug-island`: 1448 × 1086 progressive JPEGs (4:3) at the sheet's indoor or outdoor camera.
+- `art-17`: `launchers/`, what fires an attack round's warhead on the sheet (a pistol, a rifle, a bow, a sword's hilt, a knife's handle, a cane, a hand tossing a small thing, a suit's arm, a grabbing hand, a boot, a wrapped fist, a head sending waves, a fist, an open palm): each 128 × 68 px (drawn at 64 × 34), transparent, the warhead's back 44 px in; `<id>.webp` lies under the warhead and `<id>-front.webp` (fingers, a muzzle's lip, a guard) over its back end. The SVG each was drawn from stands beside it.
 
 ## Tokens
 
@@ -37,6 +38,7 @@ A file's name says who or what it is:
 - `tokens/howler.webp`: that figure's face in a round frame, a map token, by the figure's name.
 - `locations/city.jpg`: a location, by the id the sheet uses.
 - `widgets/strike.webp`: an object a widget wears, neutral grey.
+- `launchers/pistol.webp`, `launchers/pistol-front.webp`: a launcher's back and front, by the id the sheet's catalog uses.
 - `widgets/masks/strike-primary.png`: which part of that picture takes a colour, by its alpha, cut to the same size and crop.
 
 All lowercase, as the addresses are case-sensitive.
