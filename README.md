@@ -15,6 +15,7 @@ Addresses always name a tag, never a branch, so a released sheet's art can't cha
 - `art-15`: Plasmoid re-cut to its opaque body (its plasma's faint edges had left its first and last rows empty, so it measured short of head to sole).
 - `art-16`: every location repainted over a layout of its own, each with up to ten things in it that figures stand behind, and a new one, `zug-island`: 1448 × 1086 progressive JPEGs (4:3) at the sheet's indoor or outdoor camera.
 - `art-17`: `launchers/`, what fires an attack round's warhead on the sheet (a pistol, a rifle, a bow, a sword's hilt, a knife's handle, a cane, a hand tossing a small thing, a suit's arm, a grabbing hand, a boot, a wrapped fist, a head sending waves, a fist, an open palm): each 128 × 68 px (drawn at 64 × 34), transparent, the warhead's back 44 px in; `<id>.webp` lies under the warhead and `<id>-front.webp` (fingers, a muzzle's lip, a guard) over its back end. The SVG each was drawn from stands beside it.
+- `art-18`: `launchers/` painted (inked, with a 1 px warm ivory edge), twenty-nine in place of `art-17`'s fourteen drawn ones. They are the fourteen again, plus eleven that touch the warhead (an eye, a mouth, a finger, a claw, a bite, a kick, a charging shoulder, a throwing hand, a chest's light, a staff, a tentacle) and four that float 2 px clear of it (a magic seal, an aura, a rift, a cosmic body). Same size and layers; the four floating ones have no front.
 
 ## Tokens
 
