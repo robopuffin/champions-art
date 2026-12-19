@@ -17,6 +17,7 @@ Addresses always name a tag, never a branch, so a released sheet's art can't cha
 - `art-17`: `launchers/`, what fires an attack round's warhead on the sheet (a pistol, a rifle, a bow, a sword's hilt, a knife's handle, a cane, a hand tossing a small thing, a suit's arm, a grabbing hand, a boot, a wrapped fist, a head sending waves, a fist, an open palm): each 128 × 68 px (drawn at 64 × 34), transparent, the warhead's back 44 px in; `<id>.webp` lies under the warhead and `<id>-front.webp` (fingers, a muzzle's lip, a guard) over its back end. The SVG each was drawn from stands beside it.
 - `art-18`: `launchers/` painted (inked, with a 1 px warm ivory edge), twenty-nine in place of `art-17`'s fourteen drawn ones. They are the fourteen again, plus eleven that touch the warhead (an eye, a mouth, a finger, a claw, a bite, a kick, a charging shoulder, a throwing hand, a chest's light, a staff, a tentacle) and four that float 2 px clear of it (a magic seal, an aura, a rift, a cosmic body). Same size and layers; the four floating ones have no front.
 - `art-19`: `marks/`, what the sheet and the map both show on a figure: the crosshair of an aim (512 px), and STUNNED and KNOCKED OUT in comic lettering (512 × 200). The map's copies are the same files, uploaded to the game owner's Roll20 library.
+- `art-20`: `controls/`, a small painting for each control on the sheet that is no attack (an eye, a mask, a thought cloud, a speech balloon, a star, a heart, a power cell, an arm, the clock's rim, four efforts, a scope, nine ways of moving, six movement skills, a wrench, a bag, a case): thirty-two, each 64 × 64 px with 4 px clear all round, drawn at 16 to 26 px; the clock's rim 128 × 128, its middle clear. And `launchers/` again: ten redrawn (the passing boot toe-down, the head, the wrist, the knife, the eyes, the mouth, the charge, the throw, the staff, and `remote` now a hovering drone) and nine more (a ring, an amulet, a wand, a shoulder lamp, a tail, wings, a hand-held device, a portal, a companion), same size and layers; the amulet, the wings and the portal float clear of the warhead and have no front.
 
 ## Tokens
 
@@ -41,6 +42,7 @@ A file's name says who or what it is:
 - `locations/city.jpg`: a location, by the id the sheet uses.
 - `widgets/strike.webp`: an object a widget wears, neutral grey.
 - `launchers/pistol.webp`, `launchers/pistol-front.webp`: a launcher's back and front, by the id the sheet's catalog uses.
+- `controls/per.webp`: a control's painting, by the id the sheet's catalog uses.
 - `widgets/masks/strike-primary.png`: which part of that picture takes a colour, by its alpha, cut to the same size and crop.
 
 All lowercase, as the addresses are case-sensitive.
