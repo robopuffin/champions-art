@@ -20,6 +20,7 @@ Addresses always name a tag, never a branch, so a released sheet's art can't cha
 - `art-20`: `controls/`, a small painting for each control on the sheet that is no attack (an eye, a mask, a thought cloud, a speech balloon, a star, a heart, a power cell, an arm, the clock's rim, four efforts, a scope, nine ways of moving, six movement skills, a wrench, a bag, a case): thirty-two, each 64 × 64 px with 4 px clear all round, drawn at 16 to 26 px; the clock's rim 128 × 128, its middle clear. And `launchers/` again: ten redrawn (the passing boot toe-down, the head, the wrist, the knife, the eyes, the mouth, the charge, the throw, the staff, and `remote` now a hovering drone) and nine more (a ring, an amulet, a wand, a shoulder lamp, a tail, wings, a hand-held device, a portal, a companion), same size and layers; the amulet, the wings and the portal float clear of the warhead and have no front.
 - `art-21`: `controls/`, ten of the thirty-two painted again as bolder pictograms, to read at 16 and 20 px and as a plain grey shape: Leaping (a figure at full stretch over an arc), Sneaking (low and wide), Swinging (a figure hanging from a line), Climbing (a figure on a wall), Acrobatics (an X), Contortionist (a knot on a rope), and the efforts Haymaker (a swing arc), Push (a fist in a burst), Brace (planted legs) and Set (four brackets round a dot). Same size and margins.
 - `art-22`: `mechanon` is now the chrome painting with the red visor, seen from slightly above like the scenes' camera (the earlier one, gold-lined, stays at `art-12` to `art-21`); his token remade from it.
+- `art-23`: `widgets/` removed: `art-7`'s thirteen grey objects and their colour masks, which the sheet never used (it stopped recolouring at `art-10`). Earlier tags still hold them.
 
 ## Tokens
 
@@ -42,9 +43,7 @@ A file's name says who or what it is:
 - `figures/silhouette-hooded.webp`: a stand-in for someone the viewer can't make out, by its shape.
 - `tokens/howler.webp`: that figure's face in a round frame, a map token, by the figure's name.
 - `locations/city.jpg`: a location, by the id the sheet uses.
-- `widgets/strike.webp`: an object a widget wears, neutral grey.
 - `launchers/pistol.webp`, `launchers/pistol-front.webp`: a launcher's back and front, by the id the sheet's catalog uses.
 - `controls/per.webp`: a control's painting, by the id the sheet's catalog uses.
-- `widgets/masks/strike-primary.png`: which part of that picture takes a colour, by its alpha, cut to the same size and crop.
 
 All lowercase, as the addresses are case-sensitive.
